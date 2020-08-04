@@ -3,7 +3,7 @@ schema: 'http://app:3000/schema'
 documents:
   - ./app/javascript/graphql/**/*.graphql
 generates:
-  app/javascript/graphql/types.ts:
+  app/javascript/react/graphql.tsx:
     plugins:
       - typescript
       - typescript-operations
@@ -12,6 +12,13 @@ generates:
     config:
       withHooks: true
       withRefetchFn: true
+  app/javascript/vue/graphql.ts:
+    plugins:
+      - typescript
+      - typescript-operations
+      - typescript-vue-apollo
+    config:
+      withCompositionFunctions: true
   ./graphql.schema.json:
     plugins:
       - 'introspection'
