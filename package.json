@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@prettier/plugin-ruby": "^2.0.0-rc4",
-    "@swc/core": "^1.2.84",
+    "@swc/core": "^1.13.21",
     "@swc/jest": "^0.2.2",
     "@testing-library/jest-dom": "^5.14.1",
     "@testing-library/react": "^12.0.0",
